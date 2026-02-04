@@ -120,6 +120,7 @@ tokenizer.save_pretrained("qlora-adapters")
 
 
 #####OUTPUT#####
+####ypu will get th see these lines< used google colab> provides gpu by connecting the runtime to T4 (tesla 4 ) gpu
 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.12/dist-packages (from jinja2->torch>=2.4.0->unsloth) (3.0.3)
 🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
 🦥 Unsloth Zoo will now patch everything to make training faster!
