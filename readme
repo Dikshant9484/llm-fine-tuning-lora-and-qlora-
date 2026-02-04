@@ -1,0 +1,61 @@
+# QLoRA Fine-Tuning with Unsloth 🚀
+
+This repository demonstrates how to fine-tune a large language model (LLM) efficiently using **QLoRA (Quantized LoRA)** and **Unsloth**.  
+The setup allows training billion-parameter models on **limited GPU memory (e.g., NVIDIA T4 12GB)**.
+
+---
+
+## 📌 Overview
+
+Traditional fine-tuning of LLMs is expensive and requires large GPU memory.  
+This project uses:
+
+- **QLoRA** – 4-bit quantization + LoRA adapters  
+- **Unsloth** – runtime optimizations for faster and memory-efficient training  
+- **Hugging Face Transformers & Datasets**  
+- **SFTTrainer** for supervised fine-tuning  
+
+Only a **small number of parameters (LoRA adapters)** are trained while the base model remains frozen.
+
+---
+
+## 🧠 Key Concepts Used
+
+- Transformer architecture (decoder-only)
+- 4-bit **NF4 quantization**
+- **LoRA (Low-Rank Adaptation)**
+- **Supervised Fine-Tuning (SFT)**
+- GPU-accelerated training
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- PyTorch
+- Hugging Face Transformers
+- Hugging Face Datasets
+- TRL (SFTTrainer)
+- BitsAndBytes
+- Unsloth
+
+---
+
+## ⚙️ Requirements
+
+### Hardware
+- NVIDIA GPU (minimum: **Tesla T4 / 12GB VRAM** recommended)
+- CUDA-enabled environment
+
+### Software
+- Python 3.10+
+- PyTorch (CUDA enabled)
+
+---
+
+## 📦 Installation
+
+Run the following command in a **GPU-enabled environment** (Colab or local machine):
+
+```bash
+pip install unsloth transformers datasets trl accelerate bitsandbytes
